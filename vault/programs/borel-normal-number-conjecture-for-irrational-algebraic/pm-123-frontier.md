@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Borel normal number conject
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/borel-normal-number-conjecture-for-irrational-algebraic/#step-pm-123-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/pm-123-formalize|Formalize Borel normal number conjecture for irrational algebraic numbers in Lean 4]]
+
+### Unlocks
+
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/frt_1074a58aa41f|Push the frontier: Borel normal number conjecture for irrational algebraic numbers]]
 
 <!-- agihome:end -->
 

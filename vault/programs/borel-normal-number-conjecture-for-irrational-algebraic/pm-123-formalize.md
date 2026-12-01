@@ -6,7 +6,7 @@ title: "Formalize Borel normal number conjecture for irrational algebraic number
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/borel-normal-number-conjecture-for-irrational-algebraic/#step-pm-123-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Borel n
 ### Unlocks
 
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/pm-123-frontier|Map barriers, subcases & attack frontier for Borel normal number conjecture for irrational algebraic numbers]]
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/frt_1074a58aa41f|Push the frontier: Borel normal number conjecture for irrational algebraic numbers]]
 
 <!-- agihome:end -->
 

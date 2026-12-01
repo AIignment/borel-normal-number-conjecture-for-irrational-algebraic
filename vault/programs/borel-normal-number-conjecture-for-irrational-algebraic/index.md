@@ -27,6 +27,8 @@ Prove or disprove that every real irrational algebraic number is normal to every
 
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/pm-123-formalize|Formalize Borel normal number conjecture for irrational algebraic numbers in Lean 4]] `verified` · w20
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/pm-123-frontier|Map barriers, subcases & attack frontier for Borel normal number conjecture for irrational algebraic numbers]] `verified` · w30
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/frt_1074a58aa41f|Push the frontier: Borel normal number conjecture for irrational algebraic numbers]] `verified` · w60
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/task_899fe7d0c385f47d|Prove invariance of base-b normality under rational affine changes]] `verified` · w10
 
 <!-- agihome:end -->
 
