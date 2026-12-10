@@ -31,6 +31,10 @@ Prove or disprove that every real irrational algebraic number is normal to every
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/task_899fe7d0c385f47d|Prove invariance of base-b normality under rational affine changes]] `verified` · w10
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/frt_1a20cd55940f|Push the frontier: Borel normal number conjecture for irrational algebraic numbers]] `verified` · w60
 - [[programs/borel-normal-number-conjecture-for-irrational-algebraic/task_7bc0c1b9bffdfcde|Quantify the loss of block normality under digit doubling]] `verified` · w10
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/frt_6ca09ee5f0b0|Push the frontier: Borel normal number conjecture for irrational algebraic numbers]] `verified` · w60
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/task_9f5214975cece3f5|Replace the long-block hypothesis by lagged pair counts]] `verified` · w10
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/task_a050792d24415a87|Show why all lagged pairs of single digits still fail to certify normality]] `verified` · w10
+- [[programs/borel-normal-number-conjecture-for-irrational-algebraic/task_18bbdf9afabe2d62|Construct fixed-order uniform digit marginals without normality]] `verified` · w10
 
 <!-- agihome:end -->
 
